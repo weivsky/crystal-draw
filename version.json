@@ -1,0 +1,7 @@
+{
+  "productId": "crystal-draw-pro",
+  "version": "1.0.1",
+  "htmlUrl": "https://raw.githubusercontent.com/weivsky/crystal-draw/main/%E6%99%B6%E8%83%9E%E4%BA%A4%E4%BA%92-%E7%A7%91%E7%A0%94%E7%BB%98%E5%9B%BE%E7%89%88v1.1.html",
+  "publishedAt": "2026-04-05T00:00:00Z",
+  "notes": "授权管理新增检查更新按钮，可联网检查并自动更新本地 HTML。"
+}
